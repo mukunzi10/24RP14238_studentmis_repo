@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  student_mis:  # service name must be lowercase
+    build: .
+    container_name: 24RP14238
+    image: 24rp14238:latest
+    ports:
+      - "8000:80"
+    volumes:
+      - .:/var/www/html

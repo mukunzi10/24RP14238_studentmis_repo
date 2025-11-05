@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: student-mis-deployment
+  labels:
+    app: 24rp14238
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: 24rp14238
+  template:
+    metadata:
+      labels:
+        app: 24rp14238
+    spec:
+      containers:
+        - name: 24rp14238
+          image: 24rp14238:latest   # image built locally or from a registry
+          ports:
+            - containerPort: 80
+          volumeMounts:
+            - name: php-code
+              mountPath: /var/www/html
+      volumes:
+        - name: php-code
+          hostPath:
+            path: /path/to/your/local/project   # ⚠️ replace with your absolute path
+            type: Directory
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: student-mis-service
+spec:
+  selector:
+    app: 24rp14238
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: NodePort
