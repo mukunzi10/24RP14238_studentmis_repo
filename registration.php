@@ -44,89 +44,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>24RP14238 User REGISTRATION NUMBER</title>
-    <style>
-    body {
-        font-family: Arial, sans-serif;
-        max-width: 500px;
-        margin: 50px auto;
-        padding: 20px;
-        background-color: #f4f4f4;
-    }
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <!-- link css -->
+    <link rel="stylesheet" href="bootstrap/reg.css">
 
-    .container {
-        background-color: white;
-        padding: 30px;
-        border-radius: 8px;
-        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    }
-
-    h2 {
-        color: #333;
-        text-align: center;
-    }
-
-    .form-group {
-        margin-bottom: 15px;
-    }
-
-    label {
-        display: block;
-        margin-bottom: 5px;
-        color: #555;
-    }
-
-    input[type="text"],
-    input[type="email"],
-    input[type="password"],
-    select {
-        width: 100%;
-        padding: 10px;
-        border: 1px solid #ddd;
-        border-radius: 4px;
-        box-sizing: border-box;
-    }
-
-    button {
-        width: 100%;
-        padding: 12px;
-        background-color: #28a745;
-        color: white;
-        border: none;
-        border-radius: 4px;
-        cursor: pointer;
-        font-size: 16px;
-    }
-
-    button:hover {
-        background-color: #218838;
-    }
-
-    .error {
-        color: #dc3545;
-        padding: 10px;
-        background-color: #f8d7da;
-        border-radius: 4px;
-        margin-bottom: 15px;
-    }
-
-    .success {
-        color: #155724;
-        padding: 10px;
-        background-color: #d4edda;
-        border-radius: 4px;
-        margin-bottom: 15px;
-    }
-
-    .back-link {
-        text-align: center;
-        margin-top: 15px;
-    }
-
-    .back-link a {
-        color: #007bff;
-        text-decoration: none;
-    }
-    </style>
 </head>
 
 <body>

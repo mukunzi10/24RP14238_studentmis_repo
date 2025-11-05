@@ -5,47 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student MIS</title>
-    <style>
-    body {
-        font-family: Arial, sans-serif;
-        max-width: 600px;
-        margin: 50px auto;
-        padding: 20px;
-        background-color: #f4f4f4;
-    }
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <!-- link css -->
+    <link rel="stylesheet" href="bootstrap/style.css">
 
-    .container {
-        background-color: white;
-        padding: 30px;
-        border-radius: 8px;
-        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    }
-
-    h1 {
-        color: #333;
-        text-align: center;
-    }
-
-    .links {
-        display: flex;
-        justify-content: space-around;
-        margin-top: 30px;
-    }
-
-    a {
-        display: inline-block;
-        padding: 15px 30px;
-        background-color: #007bff;
-        color: white;
-        text-decoration: none;
-        border-radius: 5px;
-        transition: background-color 0.3s;
-    }
-
-    a:hover {
-        background-color: #0056b3;
-    }
-    </style>
 </head>
 
 <body>
